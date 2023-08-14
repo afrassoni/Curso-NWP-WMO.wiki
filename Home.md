@@ -1,1 +1,1 @@
-Welcome to the Curso-NWP-WMO wiki!
+Welcome to the WMO-INPE Training Course on Weather Forecasting wiki!
