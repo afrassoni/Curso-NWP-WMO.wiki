@@ -1,6 +1,4 @@
-# Training Course on the use of Numerical Weather Products in weather forecasting: Weather Forecasting - and beyond
- 
-## **Brief report and selection of participants for the face-to-face phase**
+**Brief report and selection of participants for the face-to-face phase**
 
 The first phase of the training course on the use of Numerical Weather Products in weather forecasting was conducted from 16 September to 01 November. The first phase was focused on theoretical aspects of extreme weather and environmental events that impact RA-III and RA-IV since the very-short-range up to the climate timescale, as well as the main aspects of NWP by deterministic and ensemble forecasting. 
 
